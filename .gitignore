@@ -1,0 +1,98 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# --- uv / pip ---
+.uv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+profile_default/
+ipython_config.py
+*.ipynb_checkpoints
+
+# --- Quantum / data artifacts ---
+*.qasm.out
+*.qpy
+*.qpy.bak
+results/
+runs/
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.npz
+*.npy
+calibration_data/
+ibm_runtime_jobs/
+
+# --- Secrets ---
+.env
+.env.local
+*.pem
+*.key
+ibm_quantum_token.txt
+qiskit-ibm.json
+~/.qiskit/qiskit-ibm.json
+
+# --- Editors ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# --- Coverage / testing ---
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Docs build ---
+docs/_build/
+site/
+
+# --- OpenSSL / PQC build artifacts (Month 4) ---
+oqs-provider/build/
+liboqs/build/
+*.o
+*.a
+
+# --- Project-specific ---
+TODO.local.md
+scratch/
